@@ -15,7 +15,7 @@
         "test": "node --test --experimental-test-coverage --test-reporter=spec --test-reporter=lcov --test-reporter-destination=stdout --test-reporter-destination=./coverage/lcov.info",
         "test:watch": "node --watch --test --experimental-test-coverage --test-reporter=spec --test-reporter=lcov --test-reporter-destination=stdout --test-reporter-destination=./coverage/lcov.info",
         "test:coverage": "node --test --experimental-test-coverage --test-reporter=lcov --test-reporter-destination=lcov.info src/*.test.js",
-        "cpd": "node_modules/jscpd/bin/jscpd src",
+        "cpd": "jscpd src",
         "vulnerabilities": "npm audit --omit=dev"
     },
     "type": "module",
@@ -26,14 +26,14 @@
     "main": "src/model.js",
     "types": "src/schema.d.ts",
     "devDependencies": {
-        "@trojs/lint": "^0.4.0",
+        "@trojs/lint": "^0.5.0",
         "eslint": "^10.0.0",
         "globals": "^17.0.0",
-        "jscpd": "^4.0.0"
+        "jscpd": "^5.0.0"
     },
     "repository": {
         "type": "git",
-        "url": "https://github.com/hckrnews/openapi-model"
+        "url": "https://github.com/trojs/openapi-model"
     },
     "engines": {
         "node": ">= 20"
@@ -55,9 +55,5 @@
     "funding": {
         "type": "github",
         "url": "https://github.com/sponsors/w3nl"
-    },
-    "overrides": {
-        "semver": "^7.5.3",
-        "xml2js": "^0.6.0"
     }
 }
